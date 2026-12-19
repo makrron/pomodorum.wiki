@@ -6,11 +6,11 @@
 
 | Guide | Topics Covered |
 | :--- | :--- |
-| [[Self-Hosting (Docker & Umbrel)|Self-Hosting-Docker-and-Umbrel]] | Running `pomodorum-sync-server`, `pomodorum-web`, and optional `pomodorum-mcp` via Docker Compose or Umbrel |
-| [[Sync & E2EE|Sync-and-E2EE]] | Delta sync transports, live session SSE, and Argon2id + XChaCha20-Poly1305 encryption |
-| [[AI Assistants (MCP)|MCP-AI-Assistants]] | Connecting Claude Desktop, Cursor, or remote AI clients via `stdio` or authenticated HTTP/SSE |
-| [[Browser Extension|Browser-Extension]] | Installing and pairing the Manifest V3 distraction-blocking extension |
-| [[Calendars (CalDAV & ICS)|Calendars-CalDAV-ICS]] | Connecting CalDAV servers, ICS/Webcal feeds, and native OS calendars |
+| [Self-Hosting (Docker & Umbrel)](Self-Hosting-Docker-and-Umbrel) | Running `pomodorum-sync-server`, `pomodorum-web`, and optional `pomodorum-mcp` via Docker Compose or Umbrel |
+| [Sync & E2EE](Sync-and-E2EE) | Delta sync transports, live session SSE, and Argon2id + XChaCha20-Poly1305 encryption |
+| [AI Assistants (MCP)](MCP-AI-Assistants) | Connecting Claude Desktop, Cursor, or remote AI clients via `stdio` or authenticated HTTP/SSE |
+| [Browser Extension](Browser-Extension) | Installing and pairing the Manifest V3 distraction-blocking extension |
+| [Calendars (CalDAV & ICS)](Calendars-CalDAV-ICS) | Connecting CalDAV servers, ICS/Webcal feeds, and native OS calendars |
 
 ## Core Principles
 
